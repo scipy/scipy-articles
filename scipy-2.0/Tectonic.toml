@@ -1,6 +1,6 @@
 [doc]
 name = "scipy-2.0"
-bundle = "https://data1.fullyjustified.net/tlextras-2022.0r0.tar"
+bundle = "https://relay.fullyjustified.net/default_bundle_v33.tar"
 
 [[output]]
 name = "paper"
